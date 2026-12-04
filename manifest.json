@@ -1,5 +1,7 @@
 {
   "version": "v1",
   "font": "v1/icons.ttf",
-  "glyphs": "v1/glyphs.json"
+  "glyphs": {
+    "download": "\uE000"
+  }
 }
