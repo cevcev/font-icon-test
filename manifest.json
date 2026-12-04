@@ -1,13 +1,31 @@
 {
-  "version": "v3",
+  "version": "v4",
   "font": "v3/icons.ttf",
   "glyphs": {
     "download": "\ue000",
-    "family": "\ue001",
-    "duo": "\ue002",
-    "freemium": "\ue003",
-    "student": "\ue004",
-    "premiumPlus": "\ue005",
-    "audiobook": "\ue006"
+    "family": {
+      "glyph": "\ue001",
+      "color": "#3B82F6"
+    },
+    "duo": {
+      "glyph": "\ue002",
+      "color": "#EC4899"
+    },
+    "freemium": {
+      "glyph": "\ue003",
+      "color": "#F97316"
+    },
+    "student": {
+      "glyph": "\ue004",
+      "color": "#22C55E"
+    },
+    "premiumPlus": {
+      "glyph": "\ue005",
+      "color": "#6366F1"
+    },
+    "audiobook": {
+      "glyph": "\ue006",
+      "color": "#01A4BE"
+    }
   }
 }
