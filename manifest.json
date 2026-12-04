@@ -1,7 +1,13 @@
 {
-  "version": "v1",
-  "font": "v1/icons.ttf",
+  "version": "v3",
+  "font": "v3/icons.ttf",
   "glyphs": {
-    "download": "\uE000"
+    "download": "\ue000",
+    "family": "\ue001",
+    "duo": "\ue002",
+    "freemium": "\ue003",
+    "student": "\ue004",
+    "premiumPlus": "\ue005",
+    "audiobook": "\ue006"
   }
 }
