@@ -1,0 +1,19 @@
+manifest.json
+  s_ab73a8ae9ba550::t_1a03547af53ab0 2-3,5-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6fb07e96a4964f9dc8001e7281051bc1d0ddfb7e",
+  "prompts": {},
+  "sessions": {
+    "s_ab73a8ae9ba550": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2403b-62ac-7b11-82eb-e1ceccc89110",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "TCCALTINTOP <cevahir.altintop@turkcell.com.tr>"
+    }
+  }
+}
