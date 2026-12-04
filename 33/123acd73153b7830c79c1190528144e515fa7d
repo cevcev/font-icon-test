@@ -1,0 +1,23 @@
+manifest.json
+  s_ab73a8ae9ba550::t_8094554ffc1fc3 1-5
+v1/glyphs.json
+  s_ab73a8ae9ba550::t_90a81dfb733207 1-3
+v2/glyphs.json
+  s_ab73a8ae9ba550::t_ac5b542e2a26d1 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "33123acd73153b7830c79c1190528144e515fa7d",
+  "prompts": {},
+  "sessions": {
+    "s_ab73a8ae9ba550": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2403b-62ac-7b11-82eb-e1ceccc89110",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "TCCALTINTOP <cevahir.altintop@turkcell.com.tr>"
+    }
+  }
+}
