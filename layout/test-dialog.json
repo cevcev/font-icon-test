@@ -1,3 +1,4 @@
+
 {
   "schemaVersion": 1,
   "presentation": {
@@ -40,4 +41,35 @@
             }
           },
           {
-            "t
+            "type": "text",
+            "role": "body",
+            "value": "Son ödemen alınamadı. fizy Premium avantajlarının kesilmemesi için ödeme bilgilerini güncellemelisin.",
+            "style": {
+              "size": 14,
+              "color": "#B2FFFFFF",
+              "font": "regular"
+            }
+          }
+        ],
+        "alignment": "center"
+      },
+      {
+        "type": "button",
+        "style": "primary",
+        "action": {
+          "type": "continue"
+        },
+        "text": {
+          "type": "text",
+          "role": "body",
+          "value": "Üyeliği Görüntüle",
+          "style": {
+            "font": "medium",
+            "size": 14
+          }
+        }
+      }
+    ],
+    "alignment": "center"
+  }
+}
